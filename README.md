@@ -1,12 +1,7 @@
 
 # Biomedical Signal Processing and Analysis Using MATLAB
 
-<p align="center">
-  <img src="https://img.shields.io/badge/MATLAB-R2020a%2B-orange?logo=mathworks" />
-  <img src="https://img.shields.io/badge/Domain-Biomedical%20Analytics-blue" />
-  <img src="https://img.shields.io/badge/Focus-Signal%20Processing-green" />
-  <img src="https://img.shields.io/badge/Analysis-ECG%20%7C%20EEG%20%7C%20EMG-purple" />
-</p>
+
 
 ## 📌 Project Overview
 
@@ -124,6 +119,3 @@ It develops an understanding of signal preprocessing, filtering, spectral estima
 
 
 
-<p align="center">
-  <b>Biomedical Signal Processing | MATLAB | Data Analysis</b>
-</p>
